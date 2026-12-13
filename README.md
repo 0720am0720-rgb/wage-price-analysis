@@ -1,5 +1,8 @@
 # 賃金は物価上昇に追いついているのか？
 
+## Webアプリ
+**[Webアプリを開く（Streamlit）](https://wage-price-analysis-acv5jftdpnbnhxxhqbrfbe.streamlit.app/)**
+
 ## 1. プロジェクト概要
 
 近年の物価上昇に対して、賃金がどの程度追いついているのかを、公的統計を用いて分析したプロジェクトです。
